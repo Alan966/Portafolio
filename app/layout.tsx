@@ -18,7 +18,8 @@ export const metadata: Metadata = {
     default: "Alan — Portfolio",
     template: "%s — Alan",
   },
-  description: "Personal portfolio of Alan: projects, background, and contact.",
+  description:
+    "Full-Stack Software Engineer specializing in real-time systems, event-driven architectures, and applied AI.",
 };
 
 export default function RootLayout({
